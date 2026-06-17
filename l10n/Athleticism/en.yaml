@@ -1,0 +1,24 @@
+page_name: Athleticism
+page_description: |
+  Makes Athletics skill matter more by introducing new mechanic - Exhaustion.
+
+  If your Fatigue drops below the exhaustion threshold, your movement gets hindered.
+
+  You return back to your normal state once you regenerate enough Fatigue.
+
+settings_groupName: "Settings                                               "
+settings_groupDesc: |
+  Exhaustion and rested threshold formula:
+
+  Min <= Base - Ath * AthMod <= Max
+
+stopRunning_name: Stop Running While Exhausted
+stopJumping_name: Stop Jumping While Exhausted
+exhaustedBase_name: Exhaustion Base Value
+exhaustedAthMod_name: Exhaustion Athletics Modifier
+exhaustedMin_name: Exhaustion Min Value
+exhaustedMax_name: Exhaustion Max Value
+restedBase_name: Rested Base Value
+restedAthMod_name: Rested Athletics Modifier
+restedMin_name: Rested Min Value
+restedMax_name: Rested Max Value
