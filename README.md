@@ -6,6 +6,8 @@ Once your fatigue drops to a certain threshold (close to 0), you won't be able t
 
 Mileage may vary depending on the fatigue rebalance mod you're playing with.
 
+Compatible with [RUN!](https://modding-openmw.gitlab.io/RUN/) out of the box!
+
 ## Credits
 
 **Sosnoviy Bor** - Author  
