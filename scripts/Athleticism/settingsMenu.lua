@@ -10,13 +10,12 @@ I.Settings.registerPage {
 }
 
 I.Settings.registerGroup {
-    key = 'SettingsAthleticism',
+    key = 'SettingsAthleticism_toggles',
     page = 'Athleticism',
     l10n = 'Athleticism',
-    name = 'settings_groupName',
-    description = "settings_groupDesc",
+    name = 'toggles_groupName',
     permanentStorage = true,
-    order = 10,
+    order = 1,
     settings = {
         {
             key = 'stopRunning',
@@ -30,6 +29,18 @@ I.Settings.registerGroup {
             renderer = "checkbox",
             default = true,
         },
+    }
+}
+
+I.Settings.registerGroup {
+    key = 'SettingsAthleticism_exhaustion',
+    page = 'Athleticism',
+    l10n = 'Athleticism',
+    name = 'exhaustion_groupName',
+    description = "exhaustion_groupDesc",
+    permanentStorage = true,
+    order = 10,
+    settings = {
         {
             key = 'exhaustedBase',
             name = 'exhaustedBase_name',
@@ -88,6 +99,37 @@ I.Settings.registerGroup {
             }
         },
         {
+            key = 'exhaustedCurrent',
+            name = 'exhaustedCurrent_name',
+            description = 'exhaustedCurrent_desc',
+            renderer = "number",
+            default = -1,
+            argument = {
+                disabled = true,
+            },
+        },
+        {
+            key = 'exhaustedAt100',
+            name = 'exhaustedAt100_name',
+            renderer = "number",
+            default = -1,
+            argument = {
+                disabled = true,
+            },
+        },
+    }
+}
+
+I.Settings.registerGroup {
+    key = 'SettingsAthleticism_resting',
+    page = 'Athleticism',
+    l10n = 'Athleticism',
+    name = 'settings_groupName',
+    description = "settings_groupDesc",
+    permanentStorage = true,
+    order = 10,
+    settings = {
+        {
             key = 'restedBase',
             name = 'restedBase_name',
             renderer = "SuperSlider4",
@@ -143,6 +185,25 @@ I.Settings.registerGroup {
                 showResetButton = true,
                 bottomRow = true,
             }
+        },
+        {
+            key = 'restedCurrent',
+            name = 'restedCurrent_name',
+            description = 'restedCurrent_desc',
+            renderer = "number",
+            default = -1,
+            argument = {
+                disabled = true,
+            },
+        },
+        {
+            key = 'restedAt100',
+            name = 'restedAt100_name',
+            renderer = "number",
+            default = -1,
+            argument = {
+                disabled = true,
+            },
         },
     }
 }

@@ -6,19 +6,28 @@ page_description: |
 
   You return back to your normal state once you regenerate enough Fatigue.
 
-settings_groupName: "Settings                                               "
-settings_groupDesc: |
-  Exhaustion and rested threshold formula:
+toggles_groupName: Toggles
+stopRunning_name: Stop Running When Exhausted
+stopJumping_name: Stop Jumping When Exhausted
 
-  Min <= Base - Ath * AthMod <= Max
+exhaustion_groupName: Exhaustion
+exhaustion_groupDesc: >
+  Configure your exhaustion threshold, based on Athletics skill.
+exhaustedBase_name: Base Value
+exhaustedAthMod_name: Athletics Modifier
+exhaustedMin_name: Min Cap
+exhaustedMax_name: Max Cap
+exhaustedCurrent_name: Current Threshold
+exhaustedCurrent_desc: Based on your current Athletics.
+exhaustedAt100_name: Threshold at 100 Athletics
 
-stopRunning_name: Stop Running While Exhausted
-stopJumping_name: Stop Jumping While Exhausted
-exhaustedBase_name: Exhaustion Base Value
-exhaustedAthMod_name: Exhaustion Athletics Modifier
-exhaustedMin_name: Exhaustion Min Value
-exhaustedMax_name: Exhaustion Max Value
-restedBase_name: Rested Base Value
-restedAthMod_name: Rested Athletics Modifier
-restedMin_name: Rested Min Value
-restedMax_name: Rested Max Value
+settings_groupName: Recovery
+settings_groupDesc: >
+  Configure your recovery threshold, based on Athletics skill.
+restedBase_name: Base Value
+restedAthMod_name: Athletics Modifier
+restedMin_name: Min Cap
+restedMax_name: Max Cap
+restedCurrent_name: Current Threshold
+restedCurrent_desc: Based on your current Athletics.
+restedAt100_name: Threshold at 100 Athletics

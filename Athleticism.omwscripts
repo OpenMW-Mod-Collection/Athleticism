@@ -1,2 +1,4 @@
+MENU: scripts/Athleticism/utils/sliderRenderer.lua
+
 PLAYER: scripts/Athleticism/player.lua
 MENU: scripts/Athleticism/settingsMenu.lua
